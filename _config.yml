@@ -312,6 +312,20 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
+  - specs
+  - .specify
+  - staticman.yml
+  - test-optimizations.sh
+  - Appraisals
+  - eslint.config.js
+  - PERFORMANCE.md
+  - OPTIMIZATION_SUMMARY.md
+  - PAGESPEED_OPTIMIZATIONS.md
+  - ACCESSIBILITY.md
+  - IMAGE_OPTIMIZATION.md
+  - UPGRADE_NOTES.md
+  - files/certificates_list.py
+  - files/certificates_list.csv
 
 plugins:
   - jekyll-paginate
