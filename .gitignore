@@ -1,22 +1,6 @@
-# project
-_site
-.sass-cache
-.vagrant
-.jekyll-cache
-.jekyll-metadata
-
-# Python virtual environment
+public/
+/resources/
+.hugo_build.lock
 .venv/
-venv/
-
-# general
 .DS_Store
 Thumbs.db
-ehthumbs.db
-
-# Node.js
-node_modules/
-
-Gemfile.lock
-
-beautiful-jekyll-theme-*.gem

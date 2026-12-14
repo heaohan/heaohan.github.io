@@ -1,0 +1,100 @@
+baseURL = 'https://heaohan.github.io/'
+languageCode = 'en-us'
+title = "Aohan's Corner"
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 5
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[services]
+  [services.disqus]
+    shortName = 'heaohan'
+
+[sitemap]
+  changefreq = "monthly"
+  filename = "sitemap.xml"
+
+[params]
+  description = "This website is a personal blog of Aohan He, a Software Engineer at Singapore. It contains my research notes, learning notes, and other random thoughts. I hope you find it useful!"
+  keywords = ["Aohan", "He Aohan", "Aohan He", "Software Engineer", "Singapore", "Blog"]
+  defaultTheme = "auto"
+  comments = true
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+[[params.socialIcons]]
+  name = "github"
+  title = "GitHub"
+  url = "https://github.com/heaohan"
+
+[[params.socialIcons]]
+  name = "email"
+  title = "Email"
+  url = "mailto:heaohan@gmail.com"
+
+[[params.socialIcons]]
+  name = "linkedin"
+  title = "LinkedIn"
+  url = "https://linkedin.com/in/heaohan"
+
+[menu]
+  [[menu.main]]
+    identifier = "aboutme"
+    name = "About"
+    url = "/aboutme/"
+    weight = 10
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 20
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 30
+  [[menu.main]]
+    identifier = "cv"
+    name = "CV"
+    url = "/cv/"
+    weight = 40
+  [[menu.main]]
+    identifier = "learning"
+    name = "Learning"
+    url = "/learning/"
+    weight = 50
+  [[menu.main]]
+    identifier = "now"
+    name = "Now"
+    url = "/now/"
+    weight = 60
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 70
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 80
+
+[markup.highlight]
+  noClasses = false
