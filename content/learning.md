@@ -1,24 +1,24 @@
-﻿---
+---
 title: 'Continuous Learning'
 description: 'Always remember I want to be a better Software Engineer'
 searchHidden: true
 ---
 
-Here is an overview of my journey in continuous learning as a software engineer. This page documents courses completed, books read, and skills acquired in my quest to become a better engineer. ðŸ˜„
+Here is an overview of my journey in continuous learning as a software engineer. This page documents courses completed, books read, and skills acquired in my quest to become a better engineer. 😄
 
 
-## ðŸŽ¯ Currently Learning (March 2026)
+## 🎯 Currently Learning (March 2026)
 
 **Recent Books Read:**
-- ðŸ“– *AI Engineering: Building Applications with Foundation Models* - Practical AI deployment
-- ðŸ“– *Software Architecture: The Hard Parts* - Making better architectural trade-offs
-- ðŸ“– *The Software Engineer's Guidebook* - Experiences of how to become a better software engineer
-- ðŸ“– *Head First Networking* - Fundamentals of Networking Hardware
+- 📖 *AI Engineering: Building Applications with Foundation Models* - Practical AI deployment
+- 📖 *Software Architecture: The Hard Parts* - Making better architectural trade-offs
+- 📖 *The Software Engineer's Guidebook* - Experiences of how to become a better software engineer
+- 📖 *Head First Networking* - Fundamentals of Networking Hardware
 
 **Recent Workshops & Events:**
-- âœ… HackOMania 2026 Pre-Event at NETS: Explored Singapore's payment infrastructure, ClickHouse agent demo, and Google's ADK session on multi-agent systems ([Read my experience](/2026-03-01-hackomania-pre-event-experiences/))
-- âœ… Microsoft Build your code-first agent with Azure AI Foundry
-- âœ… Powering AI with MCP Workshop
+- ✅ HackOMania 2026 Pre-Event at NETS: Explored Singapore's payment infrastructure, ClickHouse agent demo, and Google's ADK session on multi-agent systems ([Read my experience](/2026-03-01-hackomania-pre-event-experiences/))
+- ✅ Microsoft Build your code-first agent with Azure AI Foundry
+- ✅ Powering AI with MCP Workshop
 
 **Focus Areas:**
 - Foundation models and RAG systems
@@ -94,8 +94,8 @@ Here is an overview of my journey in continuous learning as a software engineer.
 
 ### Books
 
-- [System Design Interview â€“ An insider's guide](https://www.goodreads.com/book/show/54109255-system-design-interview-an-insider-s-guide)
-- [System Design Interview â€“ An Insider's Guide: Volume 2](https://www.goodreads.com/en/book/show/60631342-system-design-interview-an-insider-s-guide)
+- [System Design Interview – An insider's guide](https://www.goodreads.com/book/show/54109255-system-design-interview-an-insider-s-guide)
+- [System Design Interview – An Insider's Guide: Volume 2](https://www.goodreads.com/en/book/show/60631342-system-design-interview-an-insider-s-guide)
 - [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications)
 
 ### Courses

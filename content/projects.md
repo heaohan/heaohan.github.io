@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Featured Projects'
 description: 'Machine Vision & ML Systems in Production'
 searchHidden: true
@@ -8,7 +8,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸ¤– Vision-Guided Manufacturing Systems (2023-2025)
+## 🤖 Vision-Guided Manufacturing Systems (2023-2025)
 
 ### Slider Bar Transfer Equipment Vision System
 *Real-time measurement and guidance for slider bar assembly*
@@ -61,7 +61,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸ§  Deep Learning in Production (2021-2022)
+## 🧠 Deep Learning in Production (2021-2022)
 
 ### Wafer Inspection Deep Learning Module
 *Production-grade ML for semiconductor inspection*
@@ -80,7 +80,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸ”§ 3D Vision Systems (2021)
+## 🔧 3D Vision Systems (2021)
 
 ### Wafer 3D Inspection Module
 
@@ -98,7 +98,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## âš™ï¸ CI/CD & DevOps (2023-2025)
+## ⚙️ CI/CD & DevOps (2023-2025)
 
 ### Department-Wide CI/CD Implementation
 *Automated deployment for manufacturing software*
@@ -117,7 +117,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸ”¬ Academic Research (2016-2020)
+## 🔬 Academic Research (2016-2020)
 
 ### CUDA-Accelerated Optical Coherent Methods
 *GPU-accelerated phase retrieval for optical applications*
@@ -135,7 +135,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸŽ“ Skills Demonstrated Across Projects
+## 🎓 Skills Demonstrated Across Projects
 
 **Machine Vision:** Camera calibration, vision-guided robotics, real-time image processing, 3D reconstruction
 
@@ -151,7 +151,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## ðŸ“« Interested in Collaboration?
+## 📫 Interested in Collaboration?
 
 If you're working on similar problems or want to discuss machine vision, ML in production, or software architecture for manufacturing, I'd love to connect!
 

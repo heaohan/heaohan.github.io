@@ -1,4 +1,4 @@
-﻿---
+---
 title: Beautiful Jekyll v6.1 Updates - New Features Demo
 date: 2025-11-29
 tags: [blog, updates, jekyll, math]
@@ -8,7 +8,7 @@ mathjax: true
 
 I've just updated this website to incorporate the latest Beautiful Jekyll features! Here's what's new:
 
-## MathJax Support ðŸŽ“
+## MathJax Support 🎓
 
 You can now write beautiful mathematical expressions directly in your posts! Just add `mathjax: true` to your post's front matter.
 
@@ -66,7 +66,7 @@ Notice the author name above? You can now specify different authors for differen
 - **Sticky Footer**: The footer now stays at the bottom even on short pages
 - **Enhanced Social Links**: Support for GitLab, Bluesky, WhatsApp, Untappd, and Strava
 - **Font Awesome 6.5.2**: Access to more modern icons
-- **Twitter â†’ X**: Updated icon to match the platform's rebranding
+- **Twitter → X**: Updated icon to match the platform's rebranding
 - **Better Mobile Experience**: Fixed table scrolling and improved pagination buttons
 - **Favicon Support**: Just drop a `favicon.ico` file in your root directory
 
@@ -83,4 +83,4 @@ mathjax: true
 
 Then you can use `$inline math$` or `$$display math$$` anywhere in your post!
 
-Happy blogging! ðŸš€
+Happy blogging! 🚀

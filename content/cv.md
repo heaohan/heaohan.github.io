@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'CV'
 description: 'My Adventure'
 searchHidden: true
@@ -8,28 +8,28 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 
 ## Education
 
-- **PhD in Mechanical Engineering**, National University of Singapore (2016â€“2020)
+- **PhD in Mechanical Engineering**, National University of Singapore (2016–2020)
   - Focused on phase retrieval techniques for optical applications, including surface, displacement, and strain measurement.
   - Developed CUDA-based GPU acceleration for optical coherent methods.
   - Gained expertise in image processing, optics, and programming (C++, MATLAB, CUDA).
-- **Bachelor in Measurement Control and Information Technology**, Beihang University (2011â€“2015)
+- **Bachelor in Measurement Control and Information Technology**, Beihang University (2011–2015)
   - Specialized in optics, computer science, control systems, and signal processing.
   - Conducted research on rail wheel diameter measurement and laser structure light.
   - Graduated with top academic distinction based on GPA.
 
 ## Work Experience
 
-- **Senior / Staff Software Engineer**, Seagate Singapore International Headquarters (2022â€“Present)
+- **Senior / Staff Software Engineer**, Seagate Singapore International Headquarters (2022–Present)
   - Designed and implemented machine vision algorithms for high-precision assembly equipment, including pick-and-place tasks and defect detection.
   - Developed a hybrid rule-based and machine learning vision system for transferring slider bars.
   - Integrated CI/CD pipelines using GitHub Actions for automated software development.
   - Collaborated with cross-functional teams to design clean software architectures for automated inspection systems.
-- **Software Engineer**, Semiconductor Technologies & Instruments Pte Ltd (2020â€“2022)
+- **Software Engineer**, Semiconductor Technologies & Instruments Pte Ltd (2020–2022)
   - Designed advanced image processing algorithms for wafer inspection, including edge defect detection and bump height measurement.
   - Spearheaded the development of deep learning-based segmentation models.
   - Developed and optimized 3D inspection modules with laser profiling and confocal microscopy, including 3D UI displays and rigorous reliability testing.
   - Optimized software pipelines for high-throughput inspection systems.
-- **Teaching Assistant**, National University of Singapore (2016â€“2019)
+- **Teaching Assistant**, National University of Singapore (2016–2019)
   - Assisted in teaching modules such as Mechanics of Machines, Engineering Principles and Practice, and Mechanics of Materials.
   - Mentored undergraduate students in research projects involving image processing and system design.
 
@@ -80,9 +80,9 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 
 ## Awards
 
-- Research Scholarship, NUS (2016â€“2020)
+- Research Scholarship, NUS (2016–2020)
 - National Scholarship of China (2013)
-- First-prize Scholarship of Academic Performance, Beihang University (2012â€“2014)
+- First-prize Scholarship of Academic Performance, Beihang University (2012–2014)
 - Honorable Mention, Mathematical Contest in Modeling (2013)
 
 ## Skills
