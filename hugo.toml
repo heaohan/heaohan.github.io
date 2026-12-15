@@ -1,5 +1,5 @@
 baseURL = 'https://heaohan.github.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Aohan's Corner"
 theme = 'PaperMod'
 
@@ -20,6 +20,7 @@ enableRobotsTXT = true
   filename = "sitemap.xml"
 
 [params]
+  author = "Aohan He"
   description = "This website is a personal blog of Aohan He, a Software Engineer at Singapore. It contains my research notes, learning notes, and other random thoughts. I hope you find it useful!"
   keywords = ["Aohan", "He Aohan", "Aohan He", "Software Engineer", "Singapore", "Blog"]
   defaultTheme = "auto"
@@ -38,6 +39,7 @@ enableRobotsTXT = true
   hideSummary = false
   showtoc = true
   tocopen = false
+  assets.safari_pinned_tab = "favicon.ico"
 
 [[params.socialIcons]]
   name = "github"
