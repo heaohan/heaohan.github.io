@@ -4,5 +4,5 @@ date: 2016-08-25
 ---
 
 
-[How to read paper](https://heaohan.github.io/files/ReadPaper.pdf)
+[How to read paper](/files/ReadPaper.pdf)
 
