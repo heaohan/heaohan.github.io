@@ -12,6 +12,7 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
   - Focused on phase retrieval techniques for optical applications, including surface, displacement, and strain measurement.
   - Developed CUDA-based GPU acceleration for optical coherent methods.
   - Gained expertise in image processing, optics, and programming (C++, MATLAB, CUDA).
+  - [PhD degree (OpenCerts blockchain-verifiable)](/files/NUS-A0148677L-D066000-P12463423-38-20200430.opencert)
 - **Bachelor in Measurement Control and Information Technology**, Beihang University (2011–2015)
   - Specialized in optics, computer science, control systems, and signal processing.
   - Conducted research on rail wheel diameter measurement and laser structure light.
