@@ -1,6 +1,7 @@
 ---
 layout: search
 title: 'Search'
+description: 'Search this site'
 searchHidden: true
 ---
 

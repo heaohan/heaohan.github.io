@@ -30,7 +30,7 @@ date: 2016-07-26
 ### Bilinear interpolation
 
 >双线性插值常用于图像的放大和缩小，相比最邻近插值，马赛克效应会减小。相应的公式为
-![alt text](https://heaohan.github.io/files/2016-08-02_100647.jpg)
+![alt text](/files/2016-08-02_100647.jpg)
 
 ### randn和rand
 
@@ -43,14 +43,14 @@ date: 2016-07-26
 ### principal value
 
 对于复数域中多值方程的求解，有时候我们只需要principal value。例如对于
-![alt text](https://heaohan.github.io/files/2016-08-03_141610.jpg)
+![alt text](/files/2016-08-03_141610.jpg)
 其解有无数个：
 
-![alt text](https://heaohan.github.io/files/2016-08-03_141716.jpg)
+![alt text](/files/2016-08-03_141716.jpg)
 
 k=0的那一个是principal value：
 
-![alt text](https://heaohan.github.io/files/2016-08-03_142830.jpg)
+![alt text](/files/2016-08-03_142830.jpg)
 
 ### Complex argument 复幅角
 

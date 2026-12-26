@@ -39,7 +39,6 @@ enableRobotsTXT = true
   hideSummary = false
   showtoc = true
   tocopen = false
-  assets.safari_pinned_tab = "favicon.ico"
 
 [[params.socialIcons]]
   name = "github"

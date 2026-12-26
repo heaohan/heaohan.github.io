@@ -23,13 +23,24 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Install Hugo extended
-        run: |
-          curl -sSL -o hugo.tar.gz https://github.com/gohugoio/hugo/releases/download/v0.172.1/hugo_extended_0.172.1_linux-amd64.tar.gz
-          tar -xzf hugo.tar.gz hugo
-          sudo mv hugo /usr/local/bin/hugo
-          hugo version
+        uses: peaceiris/actions-hugo@v2
+        with:
+          hugo-version: '0.172.1'
+          extended: true
       - name: Build
         run: hugo --minify -e production
+      - name: Check built site
+        run: |
+          test -f public/index.html
+          python3 -m json.tool public/index.json > /dev/null
+          if grep -rq 'href="#"' public --include='*.html'; then echo 'dead href="#" found'; exit 1; fi
+          if grep -rq 'heaohan.github.io/files/' public --include='*.html'; then echo 'absolute self-link found'; exit 1; fi
+          for post in content/posts/*.md; do
+            if grep -q '^mathjax: true' "$post"; then
+              page="$(basename "$post" .md)"
+              grep -q 'cdn.jsdelivr.net' "public/posts/$page/index.html" || { echo "mathjax missing in $page"; exit 1; }
+            fi
+          done
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
