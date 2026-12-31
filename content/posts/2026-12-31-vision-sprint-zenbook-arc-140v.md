@@ -1,7 +1,7 @@
 ---
 title: "A Vision Sprint on the Zenbook: YOLOv10 to YOLO26 and RF-DETR on Arc 140V"
 date: 2026-12-31
-draft: true
+draft: false
 author: "Aohan He"
 description: "Eight training and inference runs in one week on an Intel Arc 140V laptop GPU: road-sign detection, pothole and brain-tumor segmentation, chest X-ray classification, and native XPU inference for RF-DETR."
 tags: ["machine-vision", "yolo", "pytorch", "intel-arc", "xpu"]

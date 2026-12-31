@@ -89,7 +89,7 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 ## Skills
 
 - **Programming**: C++, Python, MATLAB, CUDA, C#
-- **Machine Learning**: TensorFlow, PyTorch, Cognex VisionPro, Halcon
+- **Machine Learning**: TensorFlow, PyTorch, YOLO (Ultralytics), RF-DETR, Cognex VisionPro, Halcon
 - **Computer Vision**: OpenCV, Scikit-Image, Halcon, Cognex
 - **Machine Vision**: Optics, Camera Calibration, Vision-Guided Robot Control
 - **Software Development**: Agile Development, Git, CI/CD (GitHub Actions)
@@ -100,6 +100,7 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 ### Machine Learning
 - Completed courses on advanced NLP, GANs, and deep learning optimization.
 - Certifications in AI and machine learning from platforms like TensorFlow and PyTorch.
+- Completed *YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026* (Udemy, 16.5 hours, December 2026) — [certificate](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/). Trained YOLOv10/YOLO11/YOLO26 and RF-DETR natively on an Intel Arc 140V laptop GPU; see the [vision sprint post](/posts/2026-12-31-vision-sprint-zenbook-arc-140v/).
 
 ### Software Engineering
 - Read books like *Head First Design Patterns*, *The Pragmatic Programmer*, and *Head First Software Development*.

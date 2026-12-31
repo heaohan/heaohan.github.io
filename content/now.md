@@ -1,6 +1,6 @@
 ---
 title: "What I'm Doing Now"
-description: 'Updated March 2026'
+description: 'Updated December 2026'
 searchHidden: true
 ---
 
@@ -25,6 +25,7 @@ At Seagate Singapore, I'm currently:
 - *Head First Networking* - Fundamentals of Networking Hardware
 
 **Recent Events & Completions:**
+- Completed *YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026* (Udemy, 16.5 hours) and ran a week-long vision sprint training YOLOv10 to YOLO26 and RF-DETR on my Zenbook's Arc 140V GPU ([blog post](/posts/2026-12-31-vision-sprint-zenbook-arc-140v/), [certificate](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/))
 - Attended HackOMania 2026 Pre-Event at NETS: Learned about Singapore's payment backbone, ClickHouse agent demo, and Google's ADK for multi-agent systems ([blog post](/2026-03-01-hackomania-pre-event-experiences/))
 - Microsoft Build your code-first agent with Azure AI Foundry workshop
 - Powering AI with MCP Workshop
@@ -33,8 +34,8 @@ At Seagate Singapore, I'm currently:
 
 ## 🔨 Personal Projects
 
-- **Website Modernization** - Just updated to Beautiful Jekyll v6.1 with MathJax support
-- **Technical Writing** - Planning a series on machine vision in production
+- **Website Modernization** - Rebuilt on Hugo + PaperMod (December 2026)
+- **Technical Writing** - Writing about machine vision in production; latest post is the December 2026 vision sprint
 - **Tool Exploration** - Experimenting with Model Context Protocol (MCP) for AI agents
 
 ## 🎯 2025 Goals
@@ -52,6 +53,6 @@ At Seagate Singapore, I'm currently:
 
 ---
 
-*Last updated: December 1, 2025*
+*Last updated: December 31, 2026*
 
 **Want to connect?** Reach out via [email](mailto:heaohan@gmail.com) or [LinkedIn](https://www.linkedin.com/in/heaohan/)!
