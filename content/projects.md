@@ -8,7 +8,15 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 ---
 
-## 🤖 Vision-Guided Manufacturing Systems (2023-2025)
+## 🤖 Vision-Guided Manufacturing Systems (2023-2026)
+
+### Slider Bar Precise Placement Equipment Vision System
+- Vision system for placing slider bars onto a vacuum plate with very high accuracy — several microns at both ends of the bar.
+- Core challenge: achieving and holding micron-level placement accuracy at both bar ends simultaneously.
+
+### Slider Bar Fast Transfer Equipment Vision System
+- Vision system for fast transfer and placement of slider bars into very small slots on a tray.
+- Core challenge: placement speed combined with a very small target slot.
 
 ### Slider Bar Transfer Equipment Vision System
 *Real-time measurement and guidance for slider bar assembly*
@@ -141,7 +149,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 **Machine Learning:** Deep learning deployment, anomaly detection, classification, model optimization
 
-**Software Engineering:** Clean architecture, design patterns, SOLID principles, refactoring
+**Software Engineering:** Clean architecture, design patterns, SOLID principles, refactoring, Copilot (AI-assisted development: plan/agent mode, code review)
 
 **DevOps:** CI/CD pipelines, automated testing, version control, deployment automation
 

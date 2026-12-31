@@ -58,6 +58,7 @@
     \item Developed a hybrid rule-based and machine learning vision system for transferring slider bars.
     \item Integrated CI/CD pipelines using GitHub Actions for automated software development.
     \item Collaborated with cross-functional teams to design clean software architectures for automated inspection systems.
+ \item Adopted an AI-assisted development workflow with Copilot: collect requirements and constraints, study the machines and samples, then prompt Copilot in plan/agent mode to implement features and fix bugs on a branch; test on the physical stations and fix what was not anticipated; raise a pull request, trigger Copilot code review, apply agent fixes from the review, retest at the station when needed, merge, have process/other engineers audit the change, and report progress to the team.
 \end{itemize}}
 
 \cventry{2020--2022}{Software Engineer}{Semiconductor Technologies \& Instruments Pte Ltd}{}{}{
@@ -97,10 +98,11 @@
 
 \section{Technical Skills}
 \cvitemwithcomment{Programming Languages}{C++, Python, MATLAB, CUDA, C\#}{Proficient}
-\cvitemwithcomment{Machine Learning}{TensorFlow, PyTorch, Cognex VisionPro, Halcon}{Experienced}
+\cvitemwithcomment{Machine Learning}{PyTorch, YOLO, RF-DETR, Cognex VisionPro, Halcon}{Experienced}
 \cvitemwithcomment{Computer Vision}{OpenCV, Scikit-Image, Halcon, Cognex}{Experienced}
 \cvitemwithcomment{Machine Vision}{Optics, Camera Calibration, Vision-Guided Robot Control}{Experienced}
 \cvitemwithcomment{Software Development}{Agile Development, Git, CI/CD (GitHub Actions)}{Proficient}
+\cvitemwithcomment{AI-Assisted Development}{GitHub Copilot, local LLMs via Ollama, OpenCode}{Experienced}
 \cvitemwithcomment{System Design}{Distributed Systems, Data-Intensive Applications}{Intermediate}
 
 %----------------------------------------------------------------------------------------
@@ -108,6 +110,18 @@
 %----------------------------------------------------------------------------------------
 
 \section{Projects}
+\cvitem{2026}{\textbf{Slider Bar Precise Placement Equipment Vision System}}
+\begin{itemize}
+    \item Designed the vision system for placing slider bars onto a vacuum plate with very high accuracy -- several microns at both ends of the bar.
+    \item Core challenge: achieving and holding micron-level placement accuracy at both bar ends simultaneously.
+\end{itemize}
+
+\cvitem{2026}{\textbf{Slider Bar Fast Transfer Equipment Vision System}}
+\begin{itemize}
+    \item Designed the vision system for fast transfer and placement of slider bars into very small slots on a tray.
+    \item Core challenge: placement speed combined with a very small target slot.
+\end{itemize}
+
 \cvitem{2025}{\textbf{Vision System for Slider Bar Transfer Equipment}}
 \begin{itemize}
     \item Designed a machine vision system for real-time measurement and guidance for Slider Bar Transfer Equipment.
@@ -190,6 +204,9 @@
 %----------------------------------------------------------------------------------------
 
 \section{Certifications}
+\cvitem{2026}{\textbf{YOLO26 \& The Legacy: 6 in 1 YOLO Masterclass 2026}, Udemy (16.5 hours)}
+\cvitem{2026}{\textbf{Local LLMs via Ollama \& LM Studio - The Practical Guide}, Udemy (4 hours)}
+\cvitem{2026}{\textbf{OpenCode Beginner to Pro: Agentic Coding with Free AI Models}, Udemy (2 hours)}
 \cvitem{2023}{\textbf{MVTEC Halcon Certification}, Advanced Machine Vision Development}
 \cvitem{2022}{\textbf{LinkedIn Learning}, Advance Your Skills in AI and Machine Learning}
 \cvitem{2022}{\textbf{PMI-ACP Certification Preparation}, Agile Methodologies}
@@ -198,11 +215,14 @@
 \section{Continuous Learning}
 \cvitem{Machine Learning}{
     \begin{itemize}
+        \item Completed YOLO26 \& The Legacy: 6 in 1 YOLO Masterclass 2026 (Udemy, 16.5 hours); trained YOLOv10/YOLO11/YOLO26 and RF-DETR models on an Intel Arc GPU.
+        \item Completed Local LLMs via Ollama \& LM Studio - The Practical Guide (Udemy); run local models (Qwen, Muse Glimmer) on a 32 GB Lunar Lake laptop.
         \item Completed courses on advanced NLP, GANs, and deep learning optimization.
         \item Certifications in AI and machine learning from platforms like TensorFlow and PyTorch.
     \end{itemize}}
 \cvitem{Software Engineering}{
     \begin{itemize}
+        \item Completed OpenCode Beginner to Pro: Agentic Coding with Free AI Models (Udemy); use OpenCode with local models for website and tooling work.
         \item Read books like \textit{Head First Design Patterns}, \textit{The Pragmatic Programmer}, and \textit{Head First Software Development}.
         \item Completed courses on object-oriented design, software architecture, and design patterns.
         \item Gained expertise in SOLID principles, refactoring, and clean code practices.
