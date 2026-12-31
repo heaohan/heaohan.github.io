@@ -10,7 +10,8 @@ This is a [now page](https://nownownow.com/about), inspired by Derek Sivers, sho
 
 At Seagate Singapore, I'm currently:
 
-- Designing and implementing machine vision systems for next-generation hard drive assembly equipment
+- Designing and implementing vision systems for slider bar equipment: precise placement onto a vacuum plate at several-micron accuracy, and fast transfer into very small tray slots
+- Developing with an AI workflow: Muse in plan/agent mode on branches, tested on physical stations, Copilot code review on pull requests, then merge and engineer audit
 - Leading CI/CD initiatives to improve software deployment speed and reliability
 - Mentoring team members on software architecture and ML integration
 - Exploring ways to integrate generative AI into manufacturing workflows
@@ -33,6 +34,10 @@ At Seagate Singapore, I'm currently:
 - Powering AI with MCP Workshop
 - Various courses on advanced NLP and deep learning optimization
 
+**Currently Reading:**
+- *Designing Data-Intensive Applications* (2nd Edition) — finished 11 chapters, now on Chapter 12: Stream Processing. Very updated compared with the 1st edition, with many tools recently adopted across the industry.
+- *AI and ML for Coders in PyTorch* — 9 chapters in.
+
 
 ## 🔨 Personal Projects
 
@@ -52,6 +57,7 @@ At Seagate Singapore, I'm currently:
 - Jogging & Strength training
 - Following Liverpool FC's season (YNWA! ⚽)
 - Exploring Singapore's food scene and local culture
+- Resumed learning piano with SimplyPiano this year; in December I managed to play "Bohemian Rhapsody", which I really like 🎹
 
 ---
 

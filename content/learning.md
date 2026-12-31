@@ -14,6 +14,10 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - ✅ Local LLMs via Ollama & LM Studio – The Practical Guide (Udemy, 4 hours) — [certificate](https://ude.my/UC-d468f31c-a69d-4225-8c14-01d761413725)
 - ✅ OpenCode Beginner to Pro: Agentic Coding with Free AI Models (Udemy, 2 hours) — [certificate](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca)
 
+**Currently Reading:**
+- 📖 *Designing Data-Intensive Applications* (2nd Edition) — finished 11 chapters, reading Chapter 12: Stream Processing. Very updated compared with the 1st edition; adds many tools recently adopted by companies across the industry.
+- 📖 *AI and ML for Coders in PyTorch* — read 9 chapters so far.
+
 **Recent Books Read:**
 - 📖 *AI Engineering: Building Applications with Foundation Models* - Practical AI deployment
 - 📖 *Software Architecture: The Hard Parts* - Making better architectural trade-offs
@@ -43,6 +47,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Generative AI System Design Interview](https://www.goodreads.com/book/show/221577013-generative-ai-system-design-interview)
 - [AI Engineering: Building Applications with Foundation Models](https://www.goodreads.com/book/show/216848047-ai-engineering)
 - [Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications](https://www.goodreads.com/en/book/show/60715378-designing-machine-learning-systems)
+- *AI and ML for Coders in PyTorch*
 
 ### Learning Path
 
@@ -105,7 +110,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 
 - [System Design Interview – An insider's guide](https://www.goodreads.com/book/show/54109255-system-design-interview-an-insider-s-guide)
 - [System Design Interview – An Insider's Guide: Volume 2](https://www.goodreads.com/en/book/show/60631342-system-design-interview-an-insider-s-guide)
-- [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications)
+- [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications) (2nd Edition in progress, Chapter 12)
 
 ### Courses
 - [Mastering the System Design Interview](https://ude.my/UC-7ac65920-ec0b-416e-9148-5a765f9f5f0a)
