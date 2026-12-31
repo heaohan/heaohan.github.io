@@ -7,7 +7,12 @@ searchHidden: true
 Here is an overview of my journey in continuous learning as a software engineer. This page documents courses completed, books read, and skills acquired in my quest to become a better engineer. 😄
 
 
-## 🎯 Currently Learning (March 2026)
+## 🎯 Currently Learning (December 2026)
+
+**Recent Courses Completed:**
+- ✅ YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026 (Udemy, 16.5 hours) — [certificate](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/)
+- ✅ Local LLMs via Ollama & LM Studio – The Practical Guide (Udemy, 4 hours) — [certificate](https://ude.my/UC-d468f31c-a69d-4225-8c14-01d761413725)
+- ✅ OpenCode Beginner to Pro: Agentic Coding with Free AI Models (Udemy, 2 hours) — [certificate](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca)
 
 **Recent Books Read:**
 - 📖 *AI Engineering: Building Applications with Foundation Models* - Practical AI deployment
@@ -24,6 +29,8 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - Foundation models and RAG systems
 - System design for ML in production
 - Advanced software architecture patterns
+- Local LLMs and agentic coding workflows (Ollama, OpenCode)
+- Machine vision with YOLO and RF-DETR on Intel Arc GPUs
 
 ---
 
@@ -65,6 +72,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Getting Started with Power BI](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Getting%20Started%20with%20Power%20BI.pdf)
 - [HandsOn PyTorch Machine Learning](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_HandsOn%20PyTorch%20Machine%20Learning.pdf)
 - [Learning Amazon SageMaker](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Learning%20Amazon%20SageMaker.pdf)
+- [Local LLMs via Ollama & LM Studio – The Practical Guide](https://ude.my/UC-d468f31c-a69d-4225-8c14-01d761413725)
 - [Machine Learning and AI Foundations Causal Inference and Modeling](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Machine%20Learning%20and%20AI%20Foundations%20Causal%20Inference%20and%20Modeling.pdf)
 - [Machine Learning and AI Foundations Decision Trees with KNIME](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Machine%20Learning%20and%20AI%20Foundations%20Decision%20Trees%20with%20KNIME.pdf)
 - [Machine Learning and AI Foundations Prediction Causation and Statistical Inference](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Machine%20Learning%20and%20AI%20Foundations%20Prediction%20Causation%20and%20Statistical%20Inference.pdf)
@@ -89,6 +97,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Transfer Learning for Images Using PyTorch Essential Training](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Transfer%20Learning%20for%20Images%20Using%20PyTorch%20Essential%20Training.pdf)
 - [Transformers Text Classification for NLP Using BERT](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_Transformers%20Text%20Classification%20for%20NLP%20Using%20BERT.pdf)
 - [Artificial Intelligence & Machine Learning for Business](/files/certificate/Machine%20Learning/Courses/CertificateOfCompletion_AI_ML_for_Biz.pdf)
+- [YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/)
 
 ## System Design
 
@@ -114,8 +123,9 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Software Architecture: The Hard Parts](https://www.goodreads.com/book/show/58153482-software-architecture)
 - [Head First Networking](https://www.goodreads.com/book/show/6368737-head-first-networking)
 
-### Course
+### Courses
 - [Clean Code](https://seagate.udemy.com/certificate/UC-89dfae99-c616-43b6-a42f-15d454bafd10/)
+- [OpenCode Beginner to Pro: Agentic Coding with Free AI Models](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca)
 
 ### Learning Path
 - [Create cloud-native apps and services with .NET and ASP.NET Core](https://learn.microsoft.com/en-us/users/aohanhe-5055/achievements/cxef7jb9?ref=https%3A%2F%2Fwww.linkedin.com%2F)
