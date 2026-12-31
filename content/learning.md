@@ -108,7 +108,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Designing Data-Intensive Applications](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications)
 
 ### Courses
-- [Mastering the System Design Interview](https://seagate.udemy.com/certificate/UC-7ac65920-ec0b-416e-9148-5a765f9f5f0a/)
+- [Mastering the System Design Interview](https://ude.my/UC-7ac65920-ec0b-416e-9148-5a765f9f5f0a)
 
 ## Software Engineering
 
@@ -124,7 +124,7 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - [Head First Networking](https://www.goodreads.com/book/show/6368737-head-first-networking)
 
 ### Courses
-- [Clean Code](https://seagate.udemy.com/certificate/UC-89dfae99-c616-43b6-a42f-15d454bafd10/)
+- [Clean Code](https://ude.my/UC-89dfae99-c616-43b6-a42f-15d454bafd10)
 - [OpenCode Beginner to Pro: Agentic Coding with Free AI Models](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca)
 
 ### Learning Path
