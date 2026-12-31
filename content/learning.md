@@ -28,6 +28,9 @@ Here is an overview of my journey in continuous learning as a software engineer.
 - ✅ HackOMania 2026 Pre-Event at NETS: Explored Singapore's payment infrastructure, ClickHouse agent demo, and Google's ADK session on multi-agent systems ([Read my experience](/2026-03-01-hackomania-pre-event-experiences/))
 - ✅ Microsoft Build your code-first agent with Azure AI Foundry
 - ✅ Powering AI with MCP Workshop
+- ✅ GeeksHacking "Beyond the Vibes" Workshop (9 May 2026, Google Developer Space): beyond AI vibe coding — debugging AI-generated apps, automated testing, and secure deployment
+- ✅ GeeksHacking "Kubernetes: From Container to Cluster" Workshop (29 Aug 2026, Zenika Singapore): wrote Kubernetes resource files from scratch — Pod, Deployment, Service, Gateway
+- ✅ GeeksHacking AI Agentic Workflows Workshop (21 Nov 2026, Trainocate Singapore): hands-on session on moving from prompts to agentic workflows
 
 **Focus Areas:**
 - Foundation models and RAG systems

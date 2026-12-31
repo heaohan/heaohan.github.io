@@ -23,6 +23,9 @@ A few things that consistently shape how I think and live:
 - **Liverpool FC**  
   As a devoted fan, I admire the club’s resilience and fighting spirit, especially in moments where giving up would be easier.
 
+- **Piano**  
+  I resumed learning piano with SimplyPiano in 2026. In December 2026 I managed to play "Bohemian Rhapsody", which I really like.
+
 ---
 
 ### A Note on How I See Life
