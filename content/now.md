@@ -26,6 +26,8 @@ At Seagate Singapore, I'm currently:
 
 **Recent Events & Completions:**
 - Completed *YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026* (Udemy, 16.5 hours) and ran a week-long vision sprint training YOLOv10 to YOLO26 and RF-DETR on my Zenbook's Arc 140V GPU ([blog post](/posts/2026-12-31-vision-sprint-zenbook-arc-140v/), [certificate](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/))
+- Completed *Local LLMs via Ollama & LM Studio – The Practical Guide* (Udemy, 4 hours) — [certificate](https://ude.my/UC-d468f31c-a69d-4225-8c14-01d761413725)
+- Completed *OpenCode Beginner to Pro: Agentic Coding with Free AI Models* (Udemy, 2 hours) — [certificate](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca)
 - Attended HackOMania 2026 Pre-Event at NETS: Learned about Singapore's payment backbone, ClickHouse agent demo, and Google's ADK for multi-agent systems ([blog post](/2026-03-01-hackomania-pre-event-experiences/))
 - Microsoft Build your code-first agent with Azure AI Foundry workshop
 - Powering AI with MCP Workshop

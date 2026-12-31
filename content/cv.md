@@ -101,11 +101,13 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 - Completed courses on advanced NLP, GANs, and deep learning optimization.
 - Certifications in AI and machine learning from platforms like TensorFlow and PyTorch.
 - Completed *YOLO26 & The Legacy: 6 in 1 YOLO Masterclass 2026* (Udemy, 16.5 hours, December 2026) — [certificate](https://ude.my/UC-92134469-2c78-4596-8bab-88fca7f02679/). Trained YOLOv10/YOLO11/YOLO26 and RF-DETR natively on an Intel Arc 140V laptop GPU; see the [vision sprint post](/posts/2026-12-31-vision-sprint-zenbook-arc-140v/).
+- Completed *Local LLMs via Ollama & LM Studio – The Practical Guide* (Udemy, 4 hours, December 2026) — [certificate](https://ude.my/UC-d468f31c-a69d-4225-8c14-01d761413725). Run local models (Qwen, Muse Glimmer) on a 32 GB Lunar Lake laptop for agentic coding and document extraction.
 
 ### Software Engineering
 - Read books like *Head First Design Patterns*, *The Pragmatic Programmer*, and *Head First Software Development*.
 - Completed courses on object-oriented design, software architecture, and design patterns.
 - Gained expertise in SOLID principles, refactoring, and clean code practices.
+- Completed *OpenCode Beginner to Pro: Agentic Coding with Free AI Models* (Udemy, 2 hours, November 2026) — [certificate](https://ude.my/UC-d044a49d-2be7-4887-bb38-ebdcd709e8ca). Use OpenCode with local models as my coding agent for website and tooling work.
 
 ### System Design
 - Studied books like *Designing Data-Intensive Applications* and *System Design Interview*.
