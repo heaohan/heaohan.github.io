@@ -16,3 +16,5 @@
 # General multimedia files
 *.jpg binary
 *.png binary
+
+* text=auto eol=lf
