@@ -11,7 +11,7 @@ This is a [now page](https://nownownow.com/about), inspired by Derek Sivers, sho
 At Seagate Singapore, I'm currently:
 
 - Designing and implementing vision systems for slider bar equipment: precise placement onto a vacuum plate at several-micron accuracy, and fast transfer into very small tray slots
-- Developing with an AI workflow: Claude in plan/agent mode on branches, tested on physical stations, Copilot code review on pull requests, then merge and engineer audit
+- Developing with an AI workflow: Copilot in plan/agent mode on branches, tested on physical stations, Copilot code review on pull requests, then merge and engineer audit
 - Leading CI/CD initiatives to improve software deployment speed and reliability
 - Mentoring team members on software architecture and ML integration
 - Exploring ways to integrate generative AI into manufacturing workflows

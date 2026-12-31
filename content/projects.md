@@ -149,7 +149,7 @@ This page showcases selected projects from my work in machine vision, deep learn
 
 **Machine Learning:** Deep learning deployment, anomaly detection, classification, model optimization
 
-**Software Engineering:** Clean architecture, design patterns, SOLID principles, refactoring, Claude (AI-assisted development: plan/agent mode, code review)
+**Software Engineering:** Clean architecture, design patterns, SOLID principles, refactoring, Copilot (AI-assisted development: plan/agent mode, code review)
 
 **DevOps:** CI/CD pipelines, automated testing, version control, deployment automation
 

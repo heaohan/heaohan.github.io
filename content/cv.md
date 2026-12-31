@@ -25,7 +25,7 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
   - Developed a hybrid rule-based and machine learning vision system for transferring slider bars.
   - Integrated CI/CD pipelines using GitHub Actions for automated software development.
   - Collaborated with cross-functional teams to design clean software architectures for automated inspection systems.
-  - Adopted an AI-assisted development workflow with Claude: collect requirements and constraints, study the machines and samples, then prompt Claude in plan/agent mode to implement features and fix bugs on a branch; test on the physical stations and fix what was not anticipated; raise a pull request, trigger Claude code review, apply agent fixes from the review, retest at the station when needed, merge, have process/other engineers audit the change, and report progress to the team.
+  - Adopted an AI-assisted development workflow with Copilot: collect requirements and constraints, study the machines and samples, then prompt Copilot in plan/agent mode to implement features and fix bugs on a branch; test on the physical stations and fix what was not anticipated; raise a pull request, trigger Copilot code review, apply agent fixes from the review, retest at the station when needed, merge, have process/other engineers audit the change, and report progress to the team.
 - **Software Engineer**, Semiconductor Technologies & Instruments Pte Ltd (2020–2022)
   - Designed advanced image processing algorithms for wafer inspection, including edge defect detection and bump height measurement.
   - Spearheaded the development of deep learning-based segmentation models.
@@ -102,7 +102,7 @@ Please feel free to Download my CV [here](/files/cv_complex.pdf)!
 - **Computer Vision**: OpenCV, Scikit-Image, Halcon, Cognex
 - **Machine Vision**: Optics, Camera Calibration, Vision-Guided Robot Control
 - **Software Development**: Agile Development, Git, CI/CD (GitHub Actions)
-- **AI-assisted development**: Claude (plan/agent mode, code review), MCP, local LLMs via Ollama, OpenCode
+- **AI-assisted development**: Copilot (plan/agent mode, code review), MCP, local LLMs via Ollama, OpenCode
 - **System Design**: Distributed Systems, Data-Intensive Applications
 
 ## Continuous Learning
